@@ -11,6 +11,7 @@ export default function App() {
   return (
     <Router>
       <Header address={address} strkBalance={strkBalance} />
+      <div className="bg-black">Hello</div>
       <Routes>
         <Route path="/" element={<LandingPage />} />
         <Route

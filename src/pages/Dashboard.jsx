@@ -6,7 +6,10 @@ import KarmaScoreCard from "../components/KarmaScoreCard";
 import EconomicChart from "../components/EconomicChart";
 import PredictionHistory from "../components/PredictionHistory";
 import WinLossChart from "../components/WinLossChart";
-import { karmaAbi, predictionMarketAbi, erc20Abi } from "../abis";
+import { predictionMarketAbi } from "../../src/abis/predictionMarketAbi.json";
+import { erc20Abi } from "../../src/abis/erc20Abi.json";
+import { karmaAbi } from "../../src/abis/karmaAbi.json";
+// import { karmaAbi, predictionMarketAbi, erc20Abi } from "../abis/erc20Abi.json";
 
 const provider = new Provider({ sequencer: { network: "sepolia" } });
 const strkContract = new Contract(erc20Abi, process.env.REACT_APP_STRK_TOKEN_ADDRESS, provider);

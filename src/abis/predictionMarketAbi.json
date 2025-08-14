@@ -1,0 +1,70 @@
+ [
+    {
+      "type": "function",
+      "name": "place_bet",
+      "inputs": [
+        {
+          "name": "market_id",
+          "type": "core::integer::u256"
+        },
+        {
+          "name": "is_yes",
+          "type": "core::integer::u256"
+        },
+        {
+          "name": "shares",
+          "type": "core::integer::u256"
+        }
+      ],
+      "outputs": [],
+      "state_mutability": "external"
+    },
+    {
+      "type": "function",
+      "name": "resolve_market",
+      "inputs": [
+        {
+          "name": "market_id",
+          "type": "core::integer::u256"
+        },
+        {
+          "name": "result",
+          "type": "core::integer::u256"
+        }
+      ],
+      "outputs": [],
+      "state_mutability": "external"
+    },
+    {
+      "type": "function",
+      "name": "claim_payout",
+      "inputs": [
+        {
+          "name": "market_id",
+          "type": "core::integer::u256"
+        }
+      ],
+      "outputs": [],
+      "state_mutability": "external"
+    },
+    {
+      "type": "function",
+      "name": "get_predictions",
+      "inputs": [
+        {
+          "name": "market_id",
+          "type": "core::integer::u256"
+        },
+        {
+          "name": "user",
+          "type": "core::starknet::contract_address::ContractAddress"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "core::array::Array::<core::tuple::Tuple::<core::integer::u256, core::integer::u256, core::integer::u256>>"
+        }
+      ],
+      "state_mutability": "view"
+    }
+  ]
