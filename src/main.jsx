@@ -5,9 +5,9 @@ import App from './App.jsx'
 import { StarknetProvider } from '../contexts/Starknet.jsx'
 
 createRoot(document.getElementById('root')).render(
+  <StarknetProvider>
   <StrictMode>
-    <StarknetProvider>
-    <App />
-    </StarknetProvider>
+    <App /> 
   </StrictMode>
+  </StarknetProvider>
 )
